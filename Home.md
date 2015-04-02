@@ -27,3 +27,19 @@ Bluetoot, Wi-Fi (802.11b/g/n) with microUSB port
 ####Battery
 820 mAh
 
+#How to Use
+###How to shoot a picture
+
+
+###How to record a video
+
+
+###How to record in slow motion
+
+
+###How to connect to IOS device
+
+
+###How to connect to Android device
+
+
