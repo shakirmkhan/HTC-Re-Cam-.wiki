@@ -43,3 +43,11 @@ Bluetoot, Wi-Fi (802.11b/g/n) with microUSB port
 ###How to connect to an Android device
 
 
+###How to use under water
+
+
+###How to upload images and videos to an IOS device
+
+
+###How to upload images and videos to an Android device
+ 
