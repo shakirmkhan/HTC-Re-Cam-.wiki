@@ -35,7 +35,8 @@ Press the shutter button. The indicator LED flashes red and the shutter clicks.
 1. Press and hold the shutter button until recording starts. the indicator LED will flash red and your RECam will beep.
 2. Press the shutter button to stop recording. The indicator LED turns off and your RECam beeps again.
 ####How to record in slow motion
-1. 
+1. Press and hold the slow motion mode switch until the indicator LED turns blue.
+2.Press and hold the shutter button until recording starts. The indicator LED will flash blue and your RE will beep.
 
 ####How to connect to an IOS device
 
