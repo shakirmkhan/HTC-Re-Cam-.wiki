@@ -37,9 +37,9 @@ Bluetoot, Wi-Fi (802.11b/g/n) with microUSB port
 ###How to record in slow motion
 
 
-###How to connect to IOS device
+###How to connect to an IOS device
 
 
-###How to connect to Android device
+###How to connect to an Android device
 
 
