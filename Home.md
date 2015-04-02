@@ -2,6 +2,8 @@
 
 The ReCamera is a single-button control that allows you to tap a button to capture a shot or press for videos. It has cinematic shooting features like time-lapse and slow motion, which can also instantly stream onto your phone. Available for Android and IOS
 
+[ReCam](http://www.recamera.com/uk/"to this site") Re Camera website
+
 ## Specification
 
 ####Camera
