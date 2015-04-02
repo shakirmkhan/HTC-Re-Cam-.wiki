@@ -29,14 +29,13 @@ Bluetoot, Wi-Fi (802.11b/g/n) with microUSB port
 
 ##How to Use
 Turn on press and hold the shutter button for two second to power o for first time. For subsequent use, hold the RECam by the grip sensor and it will instantly power on. 
-####How to shoot a picture
-
-
+####How to take a picture
+Press the shutter button. The indicator LED flashes red and the shutter clicks.
 ####How to record a video
-
-
+1. Press and hold the shutter button until recording starts. the indicator LED will flash red and your RECam will beep.
+2. Press the shutter button to stop recording. The indicator LED turns off and your RECam beeps again.
 ####How to record in slow motion
-
+1. 
 
 ####How to connect to an IOS device
 
