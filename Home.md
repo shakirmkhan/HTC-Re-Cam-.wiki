@@ -4,26 +4,26 @@ The ReCamera is a single-button control that allows you to tap photos or press a
 
 ## Specification
 
-###Camera
+####Camera
 16MP CMOS Sensor
-###Video
+####Video
 1080p 30fps FHD video recording
-###Lens
+####Lens
 146° ultra-wide angle lens (f2.8)
-###Grip Sensor
+####Grip Sensor
 Built-in instant-on grip detection
-###One button control
+####One button control
 Tap for photos, press for video
 ###Memory
 microSD storage (8GB microSD in box). 32MB ROM/256MB DDR RAM with microSD
-###Waterproof
+####Waterproof
 IPX7 (waterproff cap enhances to IPX8)
-###Slow motion button
-###Hard coated lens
-###Long-lasting battery power
+####Slow motion button
+####Hard coated lens
+####Long-lasting battery power
 820 mAh battery is enough for 1,000 photos
-###Connectivity
+####Connectivity
 Bluetoot, Wi-Fi (802.11b/g/n) with microUSB port
-###Battery
+####Battery
 820 mAh
 
