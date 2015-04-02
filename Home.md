@@ -28,6 +28,7 @@ Bluetoot, Wi-Fi (802.11b/g/n) with microUSB port
 820 mAh
 
 ##How to Use
+Turn on press and hold the shutter button for two second to power o for first time. For subsequent use, hold the RECam by the grip sensor and it will instantly power on. 
 ####How to shoot a picture
 
 
