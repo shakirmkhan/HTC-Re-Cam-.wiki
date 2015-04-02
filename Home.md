@@ -27,27 +27,30 @@ Bluetoot, Wi-Fi (802.11b/g/n) with microUSB port
 ####Battery
 820 mAh
 
-#How to Use
-###How to shoot a picture
+##How to Use
+####How to shoot a picture
 
 
-###How to record a video
+####How to record a video
 
 
-###How to record in slow motion
+####How to record in slow motion
 
 
-###How to connect to an IOS device
+####How to connect to an IOS device
 
 
-###How to connect to an Android device
+####How to connect to an Android device
 
 
-###How to use under water
+####How to use under water
 
 
-###How to upload images and videos to an IOS device
+####How to upload images and videos to an IOS device
 
 
-###How to upload images and videos to an Android device
+####How to upload images and videos to an Android device
  
+
+####How to charge ReCam
+Connect the RECam to a power source using the ESB cable. The indicator LED turns green when RE is fully charged.
