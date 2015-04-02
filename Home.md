@@ -14,7 +14,7 @@ The ReCamera is a single-button control that allows you to tap photos or press a
 Built-in instant-on grip detection
 ####One button control
 Tap for photos, press for video
-###Memory
+####Memory
 microSD storage (8GB microSD in box). 32MB ROM/256MB DDR RAM with microSD
 ####Waterproof
 IPX7 (waterproff cap enhances to IPX8)
